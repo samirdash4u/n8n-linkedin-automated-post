@@ -28,7 +28,7 @@ The optional services are not used by the LinkedIn workflow and only start with 
 
 | Item | Minimum |
 | --- | --- |
-| OS | Linux (tested on RHEL 8); any host with Docker should work |
+| OS | Linux (tested on RHEL 8), or Windows 10/11 with Docker Desktop ([docs/windows.md](docs/windows.md)) |
 | Docker | Engine 24+ with the Compose v2 plugin (`docker compose`) |
 | RAM | 16 GB (Ollama and ComfyUI both run on CPU) |
 | Disk | 20 GB free (models about 6 GB, checkpoint 2 GB, images) |
@@ -48,6 +48,8 @@ docker compose up -d
 ./scripts/post-setup.sh     # pulls models, downloads checkpoint, runs health check
 ```
 
+On Windows, use the PowerShell scripts instead: see [docs/windows.md](docs/windows.md).
+
 Then:
 
 1. Create the LinkedIn developer app: [docs/linkedin-app-setup.md](docs/linkedin-app-setup.md).
@@ -58,6 +60,7 @@ Then:
 
 | Page | What it covers |
 | --- | --- |
+| [docs/windows.md](docs/windows.md) | Running on Windows with Docker Desktop and the PowerShell scripts |
 | [docs/pre-install.md](docs/pre-install.md) | Host checks, folders, `.env`, firewall |
 | [docs/linkedin-app-setup.md](docs/linkedin-app-setup.md) | LinkedIn developer app, products, scopes, redirect URL |
 | [docs/post-install.md](docs/post-install.md) | Models, n8n credentials, smoke test, going live |

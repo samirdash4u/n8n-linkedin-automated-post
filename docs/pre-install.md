@@ -1,5 +1,7 @@
 # Pre-install
 
+On Windows, follow [windows.md](windows.md) instead; it covers the same steps with the PowerShell scripts.
+
 Goal: a host where `docker compose up -d` works the first time, with folders, permissions and a filled-in `.env`.
 
 ## 1. Check the host
